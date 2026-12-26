@@ -1,0 +1,71 @@
+.signin .memoire,#inscription .memoire{display:flex;justify-content:flex-start;align-items:center;gap:9px;font-size:.91rem;margin-top:16px;font-weight:400;color:#456068;cursor:pointer}
+.signin .memoire input{display:block;width:17px;height:17px;min-height:auto;margin:0;accent-color:var(--teal)}
+.depart{display:flex;align-items:center;justify-content:space-between;gap:30px;background:#10333a;color:#fff;border-radius:16px;padding:30px 36px;margin-bottom:20px}
+.depart h2{font-size:1.58rem;margin-bottom:10px;letter-spacing:-.02em}
+.depart p{color:#c3dedb;max-width:490px;line-height:1.55;margin-bottom:16px}
+.depart img{width:34%;max-width:300px}
+.depart .link{color:#92ecda}
+.labVide{padding:26px}
+.labVide p{margin:8px 0 18px;max-width:610px;color:var(--muted)}
+.labVide .btn{max-width:100%;white-space:normal}
+.blocMateriel{display:grid;gap:14px;min-width:0}
+.blocMateriel[hidden],.blocMateriel [hidden],.fields [hidden],.blocMateriel:empty{display:none}
+.blocMateriel .pair,.fields label,.fields select,.fields .pair{min-width:0}
+dialog:has([data-job=equipements]){width:min(650px,94vw)}
+dialog .bar,dialog .footer{position:sticky;background:white;z-index:2}
+dialog .bar{top:0}dialog .footer{bottom:0}
+dialog .error{font-weight:500}
+.resumeModele{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 12px;padding:14px 16px;border-radius:9px;background:#eaf7f3;color:#126159;font-size:.93rem}
+.resumeModele small{width:100%;color:#416766}
+.interieurPorts{padding:22px}
+.specsPorts,.consigne,.legendePorts,.etatPort,.etage{display:flex;align-items:center;flex-wrap:wrap;gap:13px}
+.specsPorts,.consigne{justify-content:space-between}
+.specsPorts small,.specsPorts strong{display:block}
+.specsPorts small{margin-top:4px}
+.etatPort{font-size:.87rem;gap:6px;color:#486268}
+.etatPort i{width:9px;height:9px;display:inline-block;border-radius:50%;background:#bacbce}
+.occupe i{background:#008774}
+.desactive i{background:#db8850}
+.jauge{display:grid;gap:4px;min-width:170px}
+.jauge small{margin:0}
+progress{appearance:none;height:6px;width:100%;accent-color:var(--teal);border:0;border-radius:10px;background:#e5edeb;overflow:hidden}
+progress::-webkit-progress-bar{background:#e5edeb}
+progress::-webkit-progress-value{background:var(--teal)}
+.chassis{background:#14333c;border:1px solid #092b31;padding:20px;border-radius:12px;margin:18px 0 12px;color:#e4f5f4;box-shadow:inset 0 -4px #102a32}
+.seriePorts{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
+.prise{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;padding:5px 0 7px;background:#234650;border:1px solid #48676e;border-radius:6px;min-width:0;font:600 12px Consolas,monospace;color:#e4eeee}
+.prise i{background:#0d242b;display:block;width:65%;max-width:32px;height:19px;border:1px solid #8fa4aa;border-radius:2px;position:relative}
+.prise i:before{content:"";position:absolute;inset:2px 15% auto;height:5px;background:repeating-linear-gradient(90deg,#d4bd83 0 1px,transparent 1px 3px)}
+.prise i:after{content:"";position:absolute;bottom:0;left:31%;width:38%;height:4px;background:#82999f}
+.prise b{position:absolute;right:7%;top:3px;font:600 13px Arial,sans-serif;color:#ffd07f}
+.prise.occupe{background:#096e62;border-color:#5ce3c5;color:white}
+.prise.occupe i{border-color:#a3f6e5}
+.prise.desactive{background:#6d4936;border-color:#eeac7b}
+.prise:hover,.prise:focus-visible{background:#34636d;border-color:#f2fbfb;outline:2px solid #67cfbe;outline-offset:1px}
+.etage{padding-top:15px;border-top:1px solid #43616a;margin-top:16px}
+.etage strong{font-size:.87rem;font-weight:500}
+.etage .seriePorts{display:flex;flex-wrap:wrap}
+.etage small{color:#bad2d4}
+.montee{width:46px}
+.montee i{height:13px}
+.montee i:before,.montee i:after{display:none}
+.consigne{font-size:.85rem;color:var(--muted)}
+.consigne span{font-weight:600;color:#8c520c}
+@media(max-width:1100px){.seriePorts{grid-template-columns:repeat(8,minmax(0,1fr))}.chassis{padding:14px}}
+@media(max-width:850px){.seriePorts{grid-template-columns:repeat(6,minmax(0,1fr))}.interieurPorts{padding:15px}.depart{padding:24px}}
+@media(max-width:600px){.seriePorts{gap:5px}.chassis{padding:10px}.prise b{font-size:10px}.depart img{display:none}.depart{padding:20px}.depart h2{font-size:1.3rem}.jauge{width:100%}.panneauPorts .bar{gap:12px}.legendePorts{gap:8px}.etatPort{font-size:.8rem}.prise{font-size:11px}.etage .seriePorts{gap:6px}dialog .fields{gap:12px}dialog .footer{padding:12px 16px}.signin .memoire{font-size:.87rem}}
+@media(max-width:390px){.seriePorts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+dialog .fields,dialog .blocMateriel{grid-template-columns:minmax(0,1fr)}
+dialog .fields label,dialog .fields select{min-width:0;max-width:100%}
+@media(max-width:600px){
+  .panneauPorts table,.panneauPorts tbody{display:block;width:100%;min-width:0}
+  .panneauPorts thead{display:none}
+  .panneauPorts tr{display:grid;grid-template-columns:auto 1fr auto;gap:7px 14px;align-items:center;border-top:1px solid #e2ebeb;padding:12px 15px}
+  .panneauPorts td{padding:0;border:0;white-space:normal;overflow-wrap:anywhere}
+  .panneauPorts td:first-child{grid-row:1/3}
+  .panneauPorts td:nth-child(2){font-weight:600}
+  .panneauPorts td:nth-child(3){grid-column:2;grid-row:2}
+  .panneauPorts td:nth-child(4):before{content:"VLAN "}
+  .panneauPorts td:last-child:before{content:"PoE "}
+}

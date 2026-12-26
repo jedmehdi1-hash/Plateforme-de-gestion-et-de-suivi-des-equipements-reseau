@@ -1,0 +1,173 @@
+/* Inventaire, plan de câblage et outils du laboratoire. */
+aside{gap:25px}
+nav a{min-height:42px;padding-block:10px}
+nav a[data-page=lab]{margin-top:12px}
+nav a[data-page=calcul],nav a[data-page=cli]{white-space:nowrap}
+.alerteParc{border:1px solid #eac895;border-radius:12px;padding:15px 20px;margin-top:18px;display:flex;gap:12px;background:#fff8ea;color:#81431a}
+.alerteParc .ico{margin-top:3px}
+.alerteParc a{color:#713b10;font-weight:600;text-decoration:underline}
+.doublon{display:block;color:#a4341f;font-size:.82rem;font-weight:600;margin-top:4px}
+.ligneActions,.actionsIP,.resumeVLSM{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.ligneActions{justify-content:flex-end}
+.retirer:hover,.retirer:focus{color:#ad3624;background:#fff1ed;border-color:#f3c7bf}
+.btn.suppression{background:#a53625;border-color:#a53625}
+.btn.suppression:hover{background:#892b20}
+.extremite,.adresseOutil{display:grid;gap:14px;grid-template-columns:1.1fr 1fr;align-items:end}
+.extremite>div{min-width:0}
+dialog:has([data-job=liaisons]){width:min(710px,94vw)}
+.cable,.trajet,.borne{display:flex;align-items:center}
+.cable{gap:26px;justify-content:space-between;padding:19px 23px}
+.cable+.cable{border-top:1px solid var(--line)}
+.trajet{flex:1;min-width:0}
+.borne{flex:1;gap:11px;min-width:0;border:1px solid var(--line);border-radius:10px;padding:13px}
+.borne:hover{background:#f1faf8;border-color:#74c1b1}
+.borne>span{background:#e3f3ef;color:var(--teal);padding:9px;border-radius:9px}
+.borne .code,.borne b{white-space:normal;overflow-wrap:anywhere;font-weight:600}
+.borne b{background:#eaf1f2;font:600 .87rem Consolas,monospace;border-radius:5px;padding:5px 7px;margin-inline-start:auto;color:#1f4a54}
+.borne small{display:block;overflow-wrap:anywhere}
+.fil{width:12%;height:2px;background:#229888;position:relative;flex:none}
+.fil:before,.fil:after{content:"";position:absolute;border-radius:50%;width:8px;height:8px;top:-3px;background:#08796b}
+.fil:before{left:0}.fil:after{right:0}
+.introOutil{color:var(--muted);margin-top:-11px;max-width:75ch}
+.outil form,.adresseOutil,.bilanIP{padding:20px 23px}
+.outil select,.outil input,.outil label{min-width:0;max-width:100%}
+.outil input,.outil select{height:43px}
+.outil .btn.primary{min-height:43px}
+.adresseOutil{grid-template-columns:1fr 1fr auto}
+.outil .bar{padding-block:16px}
+.bilanIP{background:#12353c;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;color:white}
+.bilanIP dt{font-size:.84rem;color:#b9d6d8}
+.bilanIP dd{color:#fff;margin-top:3px}
+.bilanIP .code{font-size:1.06rem}
+.bilanIP div:first-child dd{color:#85edd1}
+.aideIP,.erreurOutil{padding:13px 22px}
+.erreurOutil{background:#fff3ed;color:#982f1f;overflow-wrap:anywhere}
+.erreurOutil:empty{display:none}
+.ligneBesoin{display:grid;grid-template-columns:1.8fr 1fr 36px;gap:13px;align-items:center;margin-bottom:10px}
+.enteteBesoin{font-size:.91rem}
+.actionsIP{margin-top:17px;flex-wrap:wrap}
+.resumeVLSM{padding:18px 23px 5px;border-top:1px solid var(--line);flex-wrap:wrap}
+.bandesIP{display:flex;margin:10px 23px 20px;gap:2px;height:10px;border-radius:5px;overflow:hidden}
+.teinte0{background:#007b6f}.teinte1{background:#3872b1}.teinte2{background:#c5752b}.teinte3{background:#8559ac}.teinte4{background:#2a8496}.libreIP{background:#d5e4e7}
+.pointIP{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:7px}
+#resultatVLSM td,#resultatVLSM th{padding:12px 10px;font-size:.92rem;white-space:nowrap}
+#resultatVLSM td:first-child,#resultatVLSM th:first-child{padding-left:23px}
+#outilCLI{display:grid;grid-template-columns:minmax(315px, .93fr) minmax(0,1.27fr);align-items:start;gap:18px}
+#formCLI,#optionsCLI{display:grid;gap:13px;min-width:0}
+#formCLI select{overflow:hidden;text-overflow:ellipsis}
+#formCLI .erreurOutil{border-radius:7px;font-size:.91rem;padding:11px}
+#optionsCLI>small{color:var(--teal);font-weight:600}
+.sortieCLI .btn:disabled{opacity:.45}
+.conseilCLI,.attenteCLI,#resultatCLI>small{display:block;padding:17px 22px;line-height:1.58}
+.conseilCLI{background:#eef8f5;color:#224e4c;font-size:.95rem}
+.consoleCLI{background:#102e34;padding:21px 23px}
+.consoleCLI pre{font:1rem/1.65 Consolas,monospace;color:#f2faf9;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;margin:8px 0 0}
+.titreConsole{color:#7ee1ca;text-transform:uppercase;letter-spacing:.09em;font-size:.76rem;font-weight:600}
+.consoleCLI pre+.titreConsole{border-top:1px solid #345259;padding-top:15px;margin-top:15px}
+@media(max-width:1100px){
+  .cable{flex-wrap:wrap;gap:12px}.trajet{flex-basis:100%}.cable>.btn{margin-left:auto}
+  #outilCLI{grid-template-columns:1fr;gap:0}.bilanIP{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+ .trajet{flex-direction:column;align-items:stretch}.fil{height:25px;width:2px;margin-inline:auto}
+ .fil:before,.fil:after{left:-3px;top:0}.fil:after{top:auto;bottom:0}
+ .cable,.outil form,.bilanIP,.resumeVLSM{padding:15px}
+ .adresseOutil,.extremite{grid-template-columns:minmax(0,1fr)}
+ .ligneBesoin{gap:7px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) 32px}
+ .bilanIP{gap:14px 8px}.bilanIP .code{font-size:.89rem;white-space:normal}.bilanIP dt{font-size:.8rem}
+ .actionsIP button{width:100%}.btn.suppression{white-space:normal}
+ .consoleCLI{padding:16px}.consoleCLI pre{font-size:.9rem}
+ .outil .bar{gap:10px}.alerteParc{font-size:.92rem}
+}
+@media(max-width:390px){.outil .bar h2{font-size:1.02rem}.outil .bar .btn{font-size:.81rem}}
+
+
+/* Interfaces physiques et choix de protocole */
+.accesCLI{display:flex;align-items:center;flex-wrap:wrap;gap:9px;padding:12px 20px;color:#11534f;background:#e5f4f0;border-radius:12px;margin-bottom:18px;font-size:.93rem}
+.accesCLI strong{margin-right:auto}
+.accesCLI a{color:#04695e;border:1px solid #b2d8d1;border-radius:8px;padding:6px 12px;background:white;font-weight:600}
+.accesCLI a:hover{border-color:#00796c}
+.choixInterfaces button[aria-pressed=true]{background:#026b60;color:#fff}
+@media(max-width:520px){.accesCLI{padding:12px}.accesCLI strong{flex-basis:75%}.accesCLI a{flex:1;text-align:center}}
+.typeMachine,.aidePorts{display:block;color:var(--muted)}
+.aidePorts{padding:0 23px 20px}
+.grilleModules,.planInterfaces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.aideCartes{align-self:center;line-height:1.45}
+.planInterfaces{grid-template-columns:repeat(auto-fill,minmax(154px,1fr));padding:18px 23px}
+.connecteur{min-width:0;text-align:left;border:1px solid #cbdedb;background:#fff;border-radius:11px;padding:13px 15px;display:grid;gap:5px;position:relative;color:var(--ink)}
+.connecteur b{font:600 1.05rem Consolas,monospace}
+.connecteur span{margin-top:6px;font-size:.86rem;color:#53666a;overflow-wrap:anywhere}
+.connecteur:after{content:"";position:absolute;top:16px;right:14px;width:8px;height:8px;background:#b9ccca;border-radius:50%}
+.cableActif{background:#effaf6;border-color:#9cd7ca}
+.cableActif span{font-weight:600;color:#046b60}
+.cableActif:after{background:#00796c}
+.connecteur:hover:not(:disabled){border-color:#00796c;box-shadow:0 2px 6px #0b454812}
+.choixIP,.choixProtocoles,.choixInterfaces{display:flex;padding:4px;background:#e5eeed;gap:3px;width:fit-content;border-radius:10px}
+.choixIP{margin:-7px 0 18px}
+.choixIP button,.choixProtocoles button,.choixInterfaces button{padding:8px 23px;font-size:.94rem;border:1px solid transparent;background:transparent;border-radius:7px;font-weight:600;color:#35575b}
+.choixIP button[aria-pressed=true],.choixProtocoles button[aria-pressed=true]{background:#fff;color:#006c60;box-shadow:0 1px 4px #0f444724}
+.choixProtocoles{width:100%;margin-top:2px}
+.choixProtocoles button{flex:1;padding-inline:7px}
+.choixInterfaces{width:100%;flex-wrap:wrap;background:transparent;padding:0;gap:7px}
+.choixInterfaces button{background:#eff7f6;color:#046b60;font:600 .88rem Consolas,monospace;padding:6px 10px}
+.choixIP button:hover,.choixProtocoles button:hover,.choixInterfaces button:hover{border-color:#88bcb3}
+.outil[hidden]{display:none}
+.bilan6{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;padding-block:22px}
+.bilan6 .code,.info6 h2,.info6 small,.navigation6 small{white-space:normal;overflow-wrap:anywhere}
+.bilan6 .code{font-size:1rem}
+.bilan6 dd{margin-top:4px;line-height:1.45}
+#bloc6{grid-template-columns:minmax(0,2fr) minmax(100px,.8fr) auto}
+#plan6{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) auto}
+#table6 td,#table6 th{padding-block:12px}
+.info6{padding-block:14px;background:#eff8f6;line-height:1.55}
+.navigation6{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 23px;border-top:1px solid var(--line)}
+.navigation6 small{text-align:center;min-width:0}
+.outil .btn:disabled{opacity:.45;cursor:default}
+@media(max-width:850px){
+ .bilan6{grid-template-columns:minmax(0,1fr);gap:12px}
+}
+@media(max-width:680px){
+ #bloc6,#plan6,.grilleModules{grid-template-columns:minmax(0,1fr)}
+ .bilan6 .code{font-size:.92rem}
+ .navigation6{padding:12px;flex-wrap:wrap}
+ .navigation6 small{width:100%;order:-1}
+ .planInterfaces{padding:14px;grid-template-columns:1fr 1fr;gap:8px}
+ .connecteur{padding:12px 10px}
+ .connecteur:after{top:14px;right:9px}
+ .connecteur b{font-size:.92rem}
+ .connecteur small{font-size:.8rem}
+ .aidePorts{padding:0 14px 15px}
+ .choixIP{width:100%;margin-top:0}
+ .choixIP button{flex:1}
+}
+
+
+/* Plans DHCP propres au compte et à chaque équipement. */
+.panneauxCLI{min-width:0}
+#actionsDHCP[hidden],#mesPools[hidden],#annulerDHCP[hidden]{display:none}
+#actionsDHCP,.gestionPool,.poolEnregistre{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#actionsDHCP .btn{flex:1;min-width:0;white-space:normal}
+#actionsDHCP #enregistrerDHCP{flex:2}
+#enregistrerDHCP{background:#e4f5f0;color:#00665b;border-color:#abdcd1}
+#enregistrerDHCP:hover{background:#d5f0e9}
+#mesPools .bar{gap:10px}
+#nombreDHCP{display:inline-block;font-size:.85rem;min-width:23px;text-align:center;color:var(--teal);background:var(--aqua);border-radius:8px}
+#nombreDHCP:empty{display:none}
+#cibleDHCP{display:block;margin-top:3px;word-break:break-word}
+#listeDHCP{max-height:325px;overflow:auto;padding:12px 22px;font-size:.93rem;color:var(--muted)}
+#listeDHCP p{margin:3px 0}
+.poolEnregistre{justify-content:space-between;padding:9px 0;overflow-wrap:anywhere}
+.poolEnregistre+.poolEnregistre{border-top:1px solid var(--line)}
+.poolEnregistre strong{color:var(--ink);margin-right:6px}
+.poolEnregistre small{display:block;margin-top:3px;font-size:.86rem}
+.gestionPool{gap:5px}
+.gestionPool .square{width:33px;min-height:33px;padding:0}
+#formCLI:has(#actionsDHCP:not([hidden])) #optionsCLI{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#formCLI:has(#actionsDHCP:not([hidden])) #optionsCLI>*{min-width:0}
+#formCLI:has(#actionsDHCP:not([hidden])) #optionsCLI>small,#optionsCLI label:has([data-champ=pool]){grid-column:1/-1}
+#formCLI:has(#actionsDHCP:not([hidden])) #optionsCLI label{display:flex;flex-direction:column;justify-content:flex-end}
+#formCLI:has(#actionsDHCP:not([hidden])) #optionsCLI input{width:100%;min-width:0;padding-inline:9px}
+@media(max-width:1080px) and (min-width:901px),(max-width:460px){
+ #formCLI:has(#actionsDHCP:not([hidden])) #optionsCLI{grid-template-columns:minmax(0,1fr)}
+ #listeDHCP{padding:10px 15px}
+}

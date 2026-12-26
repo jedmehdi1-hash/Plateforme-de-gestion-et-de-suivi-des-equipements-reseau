@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="none">
+<defs>
+ <linearGradient id="lid" x2=".92" y2="1"><stop stop-color="#e2efef"/><stop offset=".5" stop-color="#a8c4c7"/><stop offset="1" stop-color="#739398"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#517078"/><stop offset=".14" stop-color="#304951"/><stop offset="1" stop-color="#1c343d"/></linearGradient>
+ <pattern id="vent" width="7" height="5" patternUnits="userSpaceOnUse"><rect y="1" width="4" height="2.5" rx="1" fill="#142e35"/></pattern>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#497376" opacity=".4"/></pattern>
+ <g id="jack"><rect width="20" height="16" rx="1.6" fill="#102127" stroke="#789095"/><path d="M2 4h16v9H2z" fill="#060e14"/><path d="M6 2h8v3H6z" fill="#060e14"/><path d="M4 13v-4m2 4V9m2 4V9m2 4V9m2 4V9m2 4V9m2 4V9" stroke="#af915b" stroke-width="1.05"/><rect x="2" y="1.5" width="3" height="2" rx=".6" fill="#61f4ba"/></g>
+ <g id="block"><use href="#jack"/><use href="#jack" x="23"/><use href="#jack" x="46"/><use href="#jack" x="69"/><use href="#jack" transform="translate(0,34) scale(1,-1)"/><use href="#jack" transform="translate(23,34) scale(1,-1)"/><use href="#jack" transform="translate(46,34) scale(1,-1)"/><use href="#jack" transform="translate(69,34) scale(1,-1)"/></g>
+ <g id="mark"><circle r="6" stroke="#538583"/><circle r="2.7" fill="#6fe1c2"/></g>
+</defs>
+<rect width="480" height="236" fill="url(#grid)"/>
+<g stroke="#396766" stroke-width="1.2" stroke-linejoin="round"><path d="M0 115h44l83-47V24h49M380 134h56l44-25M309 143l53 31v33h72M211 118l-67 38H43v30H0M326 108l63-36h80M271 135l75 43v45M300 72l70-40h60"/></g>
+<use href="#mark" x="177" y="24"/><use href="#mark" x="435" y="207"/><use href="#mark" x="430" y="32"/><use href="#mark" x="43" y="186"/>
+<path d="M51 138l298 72 94-52-260-52Z" fill="#071e22" opacity=".48"/>
+<g transform="translate(59,89) skewY(12)">
+<path d="M0 5L103-73h268L270 5Z" fill="url(#lid)" stroke="#c4dedd"/>
+<path d="M270 5l101-78v53L270 58z" fill="#4c6a72"/>
+<g transform="translate(284,6) skewY(-38)"><rect width="75" height="36" fill="url(#vent)"/></g>
+<g transform="translate(103,-64) skewX(-52)"><rect width="64" height="22" fill="url(#vent)" opacity=".45"/><rect x="171" width="77" height="22" fill="url(#vent)" opacity=".45"/></g>
+<rect y="4" width="272" height="54" rx="3" fill="url(#panel)" stroke="#829d9f"/>
+<path d="M4 6h264" stroke="#d0e2e2"/>
+<path d="M11 38V22h19v7H11m10 0v7h8" stroke="#8ffada" stroke-width="2.7"/><circle cx="11" cy="38" r="2.5" fill="#afffec"/>
+<use href="#block" x="43" y="14"/><use href="#block" x="138" y="14"/>
+<rect x="235" y="15" width="26" height="31" rx="2" fill="#193036" stroke="#739194"/><path d="M239 19h18v9h-18zm0 14h18v9h-18z" fill="#08181e"/>
+<path d="M242 23h12m-12 15h12" stroke="#8bafb2" stroke-width="2"/>
+<g fill="#9bb5b9"><circle cx="6" cy="11" r="1.7"/><circle cx="266" cy="11" r="1.7"/><circle cx="6" cy="51" r="1.7"/><circle cx="266" cy="51" r="1.7"/></g>
+</g></svg>
