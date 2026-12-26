@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="JED EL HAK MEHDI">
+<title>ParcNet — Guide utilisateur</title>
+<link rel="icon" href="../public/logo_parcnet.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8efef;font:15px/1.53 "Segoe UI",Arial,sans-serif;color:#17363b}main{max-width:840px;margin:24px auto}section{background:#fff;padding:48px 56px;display:flex;flex-direction:column;margin-bottom:20px}
+header,footer{display:flex;gap:10px;align-items:center}header{padding-bottom:13px;border-bottom:1px solid #ccdede}header img{width:28px}header b{font-size:20px;letter-spacing:-.6px}header span,footer span{margin-left:auto}header span,.tag{font-size:11px;color:#006c60;letter-spacing:1.25px;font-weight:700;text-transform:uppercase}
+footer{border-top:1px solid #ccdede;padding-top:12px;font-size:12px;color:#46686c}footer b{font-weight:600}footer span{font:700 13px Consolas,monospace;color:#006e62}
+h1,h2,p,dl,figure{margin:0}h1{font-size:34px;letter-spacing:-.85px;line-height:1.17;margin:21px 0 12px;color:#0e3037}h2{font-size:21px;letter-spacing:-.45px;line-height:1.28;margin:23px 0 10px}p+p{margin-top:7px}.intro{font-size:16px;color:#49646a}.corps{flex:1;padding-bottom:25px}.bandeau{background:#102e34;color:white;display:flex;align-items:center;border-radius:10px;margin-top:22px;padding:20px 25px;gap:15px}.bandeau img{width:34%}.bandeau h1{font-size:27px;color:#fff;margin:7px 0;line-height:1.24}.bandeau .tag{color:#8ce1c9}.bandeau p{font-size:13px;color:#cee6e3}a{color:#006e63;font-weight:650}code{font: .94em Consolas,monospace;color:#026457;overflow-wrap:anywhere}ol{margin:0;padding-left:23px}li{padding-left:5px;margin:8px 0}li::marker{font-weight:700;color:#00786a}
+table{border-collapse:collapse;width:100%;font-size:.96em;line-height:1.44}td,th{padding:9px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #d9e5e5}th{background:#e8f4f0;color:#005d54;font-weight:650}td:first-child{width:32%;font-weight:600}td code{font-size:13px}td small{display:block;color:#46686c;font-size:.91em;font-weight:400}.note{background:#eff6f4;border-left:3px solid #00766b;padding:13px 16px;margin-top:20px}.note b{color:#005e54}
+.chrono{list-style:none;padding:0;margin:11px 0 0 5px}.chrono li{margin:0;border-left:2px solid #cfe0df;padding:0 0 15px 22px;position:relative}.chrono li:before{content:"";background:var(--c,#007769);position:absolute;left:-7px;top:5px;border-radius:50%;width:12px;height:12px;box-shadow:0 0 0 3px white}.chrono b{color:var(--c,#007769);display:block;margin-bottom:2px}.chrono li:last-child{padding-bottom:0;border-color:white}.chrono li:nth-child(2){--c:#955710}.chrono li:nth-child(3){--c:#a1322b}
+figure{overflow:auto;margin:14px 0}figure svg{display:block;width:100%;min-width:570px}svg text{font:16px Consolas,monospace;fill:#17363b}svg .label{font:600 17px "Segoe UI",sans-serif;fill:white}svg .unit text{fill:#00695d;font-weight:bold}.legende{font-size:14px;color:#486369}.aide{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:12px}.aide div{border-top:2px solid #adcbc8;padding-top:8px}.aide b{display:block;margin-bottom:5px;color:#00675a}
+@media(max-width:700px){main{margin:0}section{padding:24px 6vw}header span{font-size:10px;letter-spacing:.3px;text-align:right}.bandeau img{display:none}.bandeau h1,h1{font-size:25px}.aide{grid-template-columns:1fr}table{font-size:13px}th,td{padding:8px 6px}td code{font-size:12px}td:first-child{width:35%}footer{font-size:11px}}
+@page{size:A4;margin:0}
+@media print{body{background:#fff;font-size:14.4px;line-height:1.48;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0;width:210mm;max-width:none}section{padding:13mm 15mm 11mm;margin:0;min-height:296mm;break-after:page}section:last-child{break-after:auto}figure{overflow:visible}figure svg{min-width:0}header,footer{flex-shrink:0}section:not(:first-child) h2{margin:16px 0 8px}section:not(:first-child) .note{margin-top:15px;padding:11px 15px}section:not(:first-child) .corps{padding-bottom:16px}.chrono li{padding-bottom:10px}figure{margin:10px 0}td,th{padding:8px 10px}.legende{font-size:13.6px}}
+ .barrette{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));background:#102e34;gap:7px;padding:15px;border-radius:10px;margin:14px 0 8px}
+.barrette span{border:1px solid #728990;background:#25464e;color:#edf8f7;text-align:center;font-size:13px;padding:6px 0;border-radius:4px;font-weight:bold}
+.barrette span:nth-child(-n+4){border-color:#66d7c3;background:#006b60}
+.barrette span:after{content:"";display:block;background:repeating-linear-gradient(to right,#f0c46a 0 1px,#0d252c 1px 3px) center top / 22px 4px no-repeat #0d252c;border-radius:2px;margin:5px auto;width:27px;height:15px;border:1px solid #adc8cf}
+@media(max-width:490px){.barrette{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main>
+<section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Mise en service</span></header>
+<div class="corps">
+<div class="bandeau"><div><div class="tag">Guide utilisateur</div><h1>Plateforme de gestion et de suivi des équipements réseau</h1><p>Installation locale sous Windows avec XAMPP</p></div><img src="../public/commutateur.svg" alt="Commutateur réseau"></div>
+<h2>Démarrer ParcNet</h2>
+<ol><li>Extrayez le dossier <code>ParcNet</code> dans vos documents. Le lanceur utilise PHP et MariaDB fournis par XAMPP dans <code>C:\xampp</code>.</li>
+<li>Ouvrez <code>Demarrer_ParcNet.cmd</code> et laissez sa fenêtre ouverte. Le navigateur affiche <a href="http://127.0.0.1:8080/">http://127.0.0.1:8080/</a>. Vous pouvez utiliser le projet hors ligne.</li>
+<li>Cliquez sur <b>Créer un compte</b>. Indiquez votre nom, votre adresse électronique et un mot de passe d’au moins 10 caractères. Confirmez-le et cliquez sur <b>Créer mon compte</b>.</li></ol>
+<h2>Retrouver son espace personnel</h2>
+<p>Votre tableau de bord commence à zéro. Chaque fiche enregistrée appartient à votre compte. Deux utilisateurs peuvent choisir le même code d’inventaire pour leurs propres équipements.</p>
+<table style="margin-top:13px"><thead><tr><th>Votre objectif</th><th>Marche à suivre</th></tr></thead><tbody>
+<tr><td>Analyser son parc</td><td>Dans <b>Tableau de bord</b> ou <b>Équipements</b>, cliquez sur <b>Rapport PDF</b>. Le fichier résume le parc actif, puis détaille les problèmes et les actions recommandées. Gardez-le confidentiel.</td></tr>
+<tr><td>Revenir directement</td><td>Cochez <b>Rester connecté pendant 30 jours</b> sur votre PC personnel. Ouvrez ensuite la même adresse avec le même profil de navigateur.</td></tr>
+<tr><td>Changer de compte</td><td>Cliquez sur <b>Déconnexion</b> près de votre nom. Les autres onglets du même profil ferment aussi les fiches en cours. Enregistrez vos modifications avant de changer de compte.</td></tr>
+<tr><td>Fermer le serveur</td><td>Ouvrez <code>Arreter_ParcNet.cmd</code> et attendez la fermeture du serveur. Au prochain lancement, reprenez votre travail avec le même compte.</td></tr>
+</tbody></table>
+<div class="note"><b>Qui peut consulter les fiches ?</b> Seul le propriétaire du parc y accède. Le premier inscrit devient administrateur et gère aussi les accès. Les inscrits suivants deviennent techniciens et disposent chacun de leur propre inventaire.</div>
+</div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>01 / 07</span></footer>
+</section><section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Inventaire</span></header>
+<div class="corps">
+<h1>Configurer un commutateur</h1>
+<p class="intro">La référence choisie détermine les ports, les débits et le budget PoE.</p>
+<h2>Choisir une référence</h2>
+<ol><li>Cliquez sur <b>Ajouter un équipement</b>. Renseignez le code d’inventaire et la salle. Pour une fiche existante, cliquez sur <b>Modifier</b>.</li>
+<li>Vous pouvez indiquer l’<b>Adresse IP</b> et le <b>Masque de sous-réseau</b>. Pour <code>192.168.1.10</code>, saisissez <code>255.255.255.0</code> ou <code>/24</code>. En IPv6, utilisez un préfixe comme <code>/64</code>.</li>
+<li>Choisissez <b>Commutateur L2</b> pour la commutation de couche 2 ou <b>Commutateur L3</b> pour un modèle prenant également en charge le routage.</li>
+<li>Choisissez le modèle exact, vérifiez le résumé et cliquez sur <b>Enregistrer</b>. Pour « 2990 » ou un modèle libre, recopiez les caractéristiques de la fiche constructeur.</li></ol>
+<h2>Repérer les ports alimentés</h2>
+<table><thead><tr><th>Exemple</th><th>Accès cuivre</th><th>Liaisons montantes</th><th>Alimentation</th></tr></thead><tbody>
+<tr><td>WS-C2960-24TT-L</td><td>24 × 100 Mb/s</td><td>2 × RJ45 à 1 Gb/s</td><td>Sans PoE</td></tr>
+<tr><td>C9200L-24P-4X</td><td>24 × 1 Gb/s</td><td>4 × SFP+ à 10 Gb/s</td><td>PoE+ · 370 W</td></tr>
+<tr><td>TL-SG108PE V5</td><td>8 × 1 Gb/s</td><td>Aucune dédiée</td><td>PoE+ · 64 W</td></tr>
+</tbody></table>
+<div class="barrette"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+<p class="legende">Exemple du TP-Link TL-SG108PE V5. Sur ce schéma, les ports 1 à 4 acceptent le PoE+. Les ports 5 à 8 transportent uniquement les données.</p>
+<h2>Renseigner un port</h2>
+<p>Cliquez sur le port 1 et sélectionnez <b>Connecté</b>. Saisissez « Borne Wi-Fi », le VLAN 20 et une puissance de 13,5 W. Après enregistrement, il reste 50,5 W sur les 64 W disponibles. Les boutons U1, U2 et suivants représentent les liaisons montantes.</p>
+<div class="note"><b>Avant de changer de modèle</b>, libérez les ports incompatibles. Passer un port à l’état <b>Libre</b> efface son affectation. Le plan documente vos saisies et ne modifie aucun matériel physique.</div>
+</div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>02 / 07</span></footer>
+</section><section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Laboratoire</span></header>
+<div class="corps">
+<h1>Suivre une panne sur un seul PC</h1>
+<p class="intro">Le laboratoire est facultatif. Chaque compte peut créer un commutateur de démonstration et simuler une panne dans son propre espace.</p>
+<h2>Observer les changements d’état</h2>
+<ol class="chrono">
+<li><b>Créer mon laboratoire</b>Ouvrez <b style="display:inline">Laboratoire</b> puis créez le commutateur de test. Attendez le premier contrôle réussi. La sonde interroge le service local environ toutes les 10 secondes.</li>
+<li><b>Simuler une panne</b>Le premier échec affiche « À vérifier ». Le service continue de répondre normalement pour les comptes qui ne simulent aucune panne.</li>
+<li><b>Consulter les incidents</b>Après deux échecs consécutifs rapprochés, la fiche passe à « Indisponible ». Un seul incident reste ouvert tant que la panne continue.</li>
+<li><b>Rétablir le service</b>Au prochain contrôle réussi, l’incident se ferme. Consultez son heure de début et son heure de résolution dans la fiche.</li></ol>
+<h2>Documenter l’intervention</h2>
+<p>Dans la fiche du commutateur, cliquez sur <b>Nouvelle intervention</b>. Indiquez le diagnostic et l’action réalisée. Enregistrez, déconnectez-vous, puis revenez sur le même compte pour retrouver l’historique.</p>
+<h2>Résoudre les problèmes courants</h2>
+<table><thead><tr><th>Situation</th><th>Vérification</th></tr></thead><tbody>
+<tr><td>État inconnu</td><td>Le dernier résultat date de plus de 30 secondes ou aucun contrôle n’est disponible. Vérifiez que ParcNet est toujours ouvert.</td></tr>
+<tr><td>Non surveillé</td><td>Une fiche ordinaire sert à l’inventaire. La sonde interroge exclusivement le service de démonstration local.</td></tr>
+<tr><td>Puissance refusée</td><td>Vérifiez le port choisi, son état, son plafond individuel et le budget restant sur le commutateur.</td></tr></tbody></table>
+<div class="note"><b>Sauvegarde locale.</b> Après l’arrêt complet de ParcNet, copiez le dossier privé <code>var</code> en entier dans un emplacement sûr. Il contient la base et les clés nécessaires à sa réouverture. Gardez-le hors des archives de diffusion.</div>
+</div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>03 / 07</span></footer>
+</section>
+<section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Inventaire et liaisons</span></header>
+<div class="corps">
+<h1>Relier les machines du parc</h1>
+<p class="intro">Un câble relie deux interfaces identifiées. ParcNet conserve le plan dans votre compte et réserve les ports concernés.</p>
+<h2>Résoudre une adresse en double</h2>
+<p>Si deux équipements actifs utilisent <code>192.168.3.1</code>, le tableau de bord signale le conflit. Ouvrez chaque fiche et comparez les adresses avec votre plan d’adressage. Cliquez sur <b>Modifier</b> pour corriger la fiche concernée.</p>
+<p>Une nouvelle fiche ne peut pas reprendre l’adresse IP ou le numéro de série d’une autre fiche active du même compte. Ces champs restent facultatifs si vous ignorez leurs valeurs.</p>
+<h2>Créer une liaison</h2>
+<ol><li>Ajoutez deux machines actives. Le tableau ci-dessous donne un exemple de câblage entre un commutateur et un PC.</li></ol>
+<table><thead><tr><th>Machine</th><th>Adresse IP</th><th>Interface</th></tr></thead><tbody>
+<tr><td>SW-LAB-01</td><td>192.168.3.1</td><td>P1 sur le commutateur</td></tr>
+<tr><td>PC-01</td><td>192.168.3.2</td><td>Eth0 sur le PC</td></tr></tbody></table>
+<ol start="2"><li>Ouvrez <b>Liaisons</b>, puis <b>Relier deux machines</b>. Sélectionnez les deux équipements. Cliquez sur <b>Choisir une interface</b> de chaque côté, sélectionnez une prise libre et cliquez sur <b>Relier</b>.</li>
+<li>Ouvrez la fiche du commutateur. Le port P1 indique la machine distante. Vous pouvez compléter le VLAN et la puissance PoE si le matériel le permet.</li></ol>
+<h2>Déconnecter, archiver ou supprimer</h2>
+<table><thead><tr><th>Action</th><th>Conséquence</th></tr></thead><tbody>
+<tr><td>Déconnecter</td><td>Retire la liaison et libère les deux interfaces, y compris les affectations VLAN et PoE.</td></tr>
+<tr><td>Archiver</td><td>Conserve la fiche et son historique. Déconnectez les liaisons et résolvez tout incident ouvert avant l’archivage.</td></tr>
+<tr><td>Supprimer</td><td>Après confirmation du code, efface définitivement la fiche, ses ports et ses historiques. Les autres machines restent disponibles.</td></tr>
+</tbody></table>
+<div class="note"><b>Portée des changements.</b> Le plan décrit les connexions dans l’inventaire. Il ne modifie aucun appareil physique.</div></div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>04 / 07</span></footer>
+</section><section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Outils réseau</span></header>
+<div class="corps">
+<h1>Calculer et préparer les commandes</h1>
+<h2>Répartir les adresses IPv4</h2>
+<p>Ouvrez <b>Calcul IP et VLSM</b>. Saisissez <code>192.168.1.10</code> et <code>/24</code> ou <code>255.255.255.0</code>. Le bouton <b>Calculer</b> affiche le réseau de départ, la plage utilisable, la diffusion et le masque inverse.</p>
+<p>Ajoutez une ligne pour chaque besoin. Cliquez sur <b>Répartir les adresses</b>. Les blocs sont attribués du plus grand au plus petit.</p>
+<table style="margin-top:12px"><thead><tr><th>Service</th><th>Hôtes</th><th>Bloc attribué</th><th>Adresses utilisables</th></tr></thead><tbody>
+<tr><td>Administration</td><td>60</td><td><code>192.168.1.0/26</code></td><td>.1 à .62</td></tr>
+<tr><td>Laboratoire</td><td>30</td><td><code>192.168.1.64/27</code></td><td>.65 à .94</td></tr>
+<tr><td>Invités</td><td>12</td><td><code>192.168.1.96/28</code></td><td>.97 à .110</td></tr></tbody></table>
+<p class="note">Il reste <b>144 adresses</b> dans le bloc de départ. Utilisez <b>Copier le tableau</b> pour conserver la répartition dans un tableur.</p>
+<h2>Préparer un filtrage par adresse IP</h2>
+<ol><li>Ouvrez <b>Assistant CLI</b>. Sélectionnez la plateforme correspondant à votre matériel. Choisissez l’opération de blocage pour Cisco IOS ou Cisco ASA.</li>
+<li>Indiquez le nom de l’ACL déjà appliquée et l’adresse source à bloquer. Si vous indiquez une destination, la règle vise uniquement ce destinataire. En IOS, précisez un numéro de séquence libre placé avant toute autorisation correspondante.</li>
+<li>Cliquez sur <b>Générer les commandes</b>. Lisez les vérifications, la configuration et les contrôles proposés. Le bouton <b>Copier</b> reprend la configuration seule.</li></ol>
+<h2>Autres opérations</h2>
+<p>Choisissez une route statique, la route par défaut, la création d’un VLAN, le routage inter-VLAN, l’adressage d’un routeur ou le changement de nom. <b>Exemple</b> charge un scénario fictif adapté à l’opération.</p>
+<div class="note"><b>Avant toute utilisation</b>, vérifiez la version du système, les interfaces, les règles existantes et votre accès d’administration. ParcNet prépare du texte sans exécuter de commande. Les résultats de ces deux outils restent dans la page jusqu’à sa fermeture ou au changement de rubrique.</div></div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>05 / 07</span></footer>
+</section><section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Atelier réseau</span></header>
+<div class="corps">
+<h1>Du câblage aux protocoles</h1>
+
+<h2>Ajouter les trois machines</h2>
+<ol><li>Ouvrez <b>Équipements</b>, puis <b>Ajouter un serveur</b>. Indiquez son rôle principal, son système et le nombre d’interfaces Ethernet. Avec 0, le nommage reste libre.</li>
+<li>Choisissez <b>Ajouter un équipement</b>, puis le type <b>Routeur</b>. Sélectionnez une référence et la carte présente dans chaque emplacement. Répétez pour le deuxième routeur.</li></ol>
+<table><thead><tr><th>Code d’inventaire</th><th>Configuration</th><th>Interface à relier</th></tr></thead><tbody>
+<tr><td>SRV-DNS</td><td>DNS, Debian, deux interfaces</td><td>Eth0 vers R1</td></tr>
+<tr><td>R1</td><td>ISR 4331, NIM-2T en 0/1</td><td>Gi0/0/0 vers le serveur<br>Se0/1/0 vers R2</td></tr>
+<tr><td>R2</td><td>ISR 1941, HWIC-2T en 0/0</td><td>Se0/0/0 vers R1</td></tr>
+</tbody></table>
+<p style="margin-top:10px">Dans la fiche de R1, cliquez sur chaque interface libre et choisissez l’autre extrémité. Déconnectez une carte avant son retrait.</p>
+<h2>Découper un préfixe IPv6</h2>
+<p>Dans <b>Calcul IP et VLSM</b>, sélectionnez <b>IPv6</b>. Pour <code>2001:db8:42:3::25/48</code>, le réseau est <code>2001:db8:42::/48</code>. Entrez <code>/64</code> comme préfixe cible et cliquez sur <b>Découper</b>. Vous obtenez 65 536 blocs. Saisissez <b>65536</b> comme numéro de départ pour atteindre <code>2001:db8:42:ffff::/64</code>.</p>
+<h2>Préparer les commandes</h2>
+<table><thead><tr><th>Raccourci</th><th>Paramètres à vérifier</th></tr></thead><tbody>
+<tr><td>STP</td><td>Indiquez le VLAN et le rôle de racine principale ou secondaire. Conservez le mode PVST+ ou Rapid PVST+ existant.</td></tr>
+<tr><td>RIPv2</td><td>Sur R1, indiquez les réseaux IPv4 directement connectés. Choisissez Se0/1/0 pour les échanges avec R2.</td></tr>
+<tr><td>RIPng</td><td>Choisissez le nom du processus et les interfaces IPv6 vers les routeurs voisins.</td></tr>
+</tbody></table>
+<div class="note"><b>Générer les commandes</b> affiche le texte et les vérifications. ParcNet ne lance aucun protocole sur les appareils. Vérifiez les interfaces et la configuration dans votre laboratoire.</div></div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>06 / 07</span></footer>
+</section>
+
+<section>
+<header><img src="../public/logo_parcnet.svg" alt=""><b>ParcNet</b><span>Guide utilisateur &nbsp; / &nbsp; Atelier réseau</span></header>
+<div class="corps">
+<h1>Interfaces, paquets et DHCP</h1>
+<h2>Choisir une interface</h2>
+<p>Dans <b>Liaisons</b>, cliquez sur <b>Relier deux machines</b>. Pour chaque équipement, ouvrez <b>Choisir une interface</b>. La recherche apparaît à partir de neuf prises.</p>
+<table style="margin-top:12px"><thead><tr><th>État déclaré</th><th>Action possible</th></tr></thead><tbody>
+<tr><td style="color:#106141;background:#e0f6e8">Vert · Libre</td><td>Sélectionnez la prise, puis celle de l’autre machine. Cliquez sur <b>Relier</b>.</td></tr>
+<tr><td style="color:#704d00;background:#fff1bb">Jaune · Connecté</td><td>Consultez la destination. Libérez la prise avant de la réutiliser.</td></tr>
+<tr><td style="color:#992423;background:#ffe4e4">Rouge · Hors service</td><td>Sur la fiche, cliquez sur le port du commutateur ou sur <b>Modifier un état</b>. Choisissez <b>Libre</b> après réparation.</td></tr>
+</tbody></table>
+<h2>Suivre un échange ARP</h2>
+<ol><li>Ouvrez <b>Paquets et ARP</b>. Gardez la topologie d’exemple et <b>ARP puis ping</b>. La première trame montre la requête du PC pour trouver la MAC de <code>192.168.10.2</code>.</li>
+<li>Appuyez sur <b>Étape suivante</b>. Dans la réponse, relevez la MAC du serveur. Cliquez sur <b>Lire</b> pour voir le ping, puis sur <b>ARP</b> pour ne garder que la requête et la réponse.</li>
+<li>Pour refaire l’exercice sur vos liaisons, sélectionnez <b>Mon parc</b> et deux hôtes IPv4 du même sous-réseau et du même VLAN. Les adresses MAC sont simulées.</li></ol>
+<p>Dans le <b>Journal des paquets</b>, cliquez sur une trame pour consulter ses adresses MAC et son VLAN. Cliquez sur <b>Tous</b> pour afficher à nouveau tous les protocoles.</p>
+<h2>Ajouter un pool DHCP</h2>
+<p>Dans <b>Assistant CLI</b>, choisissez <b>DHCP</b>, puis <b>Exemple</b>. Le réseau <code>192.168.10.0/24</code> utilise la passerelle <code>192.168.10.1</code> et le DNS <code>192.168.10.2</code>. La plage de <code>192.168.10.20</code> à <code>192.168.10.200</code> contient 181 adresses. Cliquez sur <b>Générer les commandes</b> et contrôlez les exclusions et le bail.</p>
+<p style="margin-top:10px">Cliquez sur <b>Enregistrer le pool</b> pour le retrouver dans votre compte. Pour préparer un autre réseau, choisissez <b>Ajouter un pool DHCP</b>. Sélectionnez le routeur ou le commutateur L3 avant de remplir les champs. Chaque équipement possède sa propre liste. La saisie manuelle conserve une liste séparée.</p>
+<p style="margin-top:10px">Dans <b>Mes pools DHCP</b>, utilisez le crayon pour modifier un pool. <b>Générer tout</b> regroupe les pools enregistrés de la liste. <b>Copier</b> place la configuration dans le presse-papiers.</p>
+<div class="note">Dans <b>Paquets et ARP</b>, l’échange <b>DHCP · 4 étapes</b> illustre la recherche, l’offre, la demande et la confirmation. Aucune adresse réelle n’est attribuée.</div>
+</div>
+<footer><b>JED EL HAK MEHDI</b> &nbsp; / &nbsp; Gestion du parc réseau<span>07 / 07</span></footer>
+</section>
+</main></body></html>
